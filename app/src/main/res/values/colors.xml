@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta Imperial Estricta - CERO MORADO -->
+    <color name="imperial_bg_dark">#FF05070A</color>
+    <color name="imperial_surface_dark">#FF0F172A</color>
+    <color name="imperial_gold">#FFD4AF37</color>
+    <color name="imperial_emerald">#FF10B981</color>
+    <color name="imperial_blue">#FF3B82F6</color>
+    <color name="imperial_cyan">#FF06B6D4</color>
+    <color name="imperial_orange">#FFF97316</color>
+    <color name="imperial_red">#FFEF4444</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
